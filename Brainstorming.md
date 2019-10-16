@@ -1,0 +1,2 @@
+This is a space where we can jot down short/crazy ideas that may be useful in the future but need to be parked:
+- Can we involve CLARIAH for NLP ? https://www.clariah.nl/en/
