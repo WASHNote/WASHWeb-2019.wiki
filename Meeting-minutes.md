@@ -1,1 +1,1 @@
-TODO
+* [2019-10-15](https://github.com/WASHNote/WASHWeb/wiki/Minutes-for-October-15th-2019)
