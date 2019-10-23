@@ -14,7 +14,7 @@
 # Roadmap
 
 - Introduce the idea, see: https://washnote.com/washweb/
-- Introduce the first initiative (blog pending): The WASH Web Registry
+- Introduce the first initiative The WASH Web Registry: https://washnote.com/2019/10/23/washweb-registry/
 - Guidelines on how to contribute to the Registry
 
 # Channels
