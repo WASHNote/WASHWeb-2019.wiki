@@ -7,6 +7,13 @@ actively used for planning and tracking progress of the WASHWeb project. As
 such, the information stored in this wiki is temporary/fluid in nature and
 requires regular updates to keep fresh and relevant.
 
+## Organising
+
+* [Issue tracker](https://github.com/nickdickinson/WASHWeb/issues)
+* [Milestones](https://github.com/nickdickinson/WASHWeb/milestones)
+* [Project boards](https://github.com/nickdickinson/WASHWeb/projects)
+* [This Wiki](https://github.com/nickdickinson/WASHWeb/wiki)
+
 ## Meeting Minutes
 
 * [[2019-10-15]]
