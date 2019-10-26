@@ -1,6 +1,6 @@
 # Welcome to the WASHWeb Wiki!
 
-> Exploration of how to link WASH enabling environment data and more
+> Exploration of how to link water, sanitation and hygiene (WASH) data and more.
 
 This is a collaborative space which serves as our *"project memory"*. It is
 actively used for planning and tracking progress of the WASHWeb project. As
