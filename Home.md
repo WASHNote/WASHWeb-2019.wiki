@@ -19,6 +19,10 @@ requires regular updates to keep fresh and relevant.
 * [[2019-10-15]]
 * [[2019-10-23]]
 
+## Wikidata
+
+* [decentral1se as Decentral1seNL](https://www.wikidata.org/wiki/User:Decentral1seNL)
+
 ## Plan Documents
 
 * [[Communication]]
