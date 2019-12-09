@@ -22,6 +22,8 @@ requires regular updates to keep fresh and relevant.
 ## Wikidata
 
 * [decentral1se as Decentral1seNL](https://www.wikidata.org/wiki/User:Decentral1seNL)
+* [nickdickinson as Waternote](https://www.wikidata.org/wiki/User:Waternote)
+
 
 ## Plan Documents
 
