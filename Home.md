@@ -24,6 +24,10 @@ requires regular updates to keep fresh and relevant.
 * [decentral1se as Decentral1seNL](https://www.wikidata.org/wiki/User:Decentral1seNL)
 * [nickdickinson as Waternote](https://www.wikidata.org/wiki/User:Waternote)
 
+## Use cases (draft)
+
+* [First country use case (Burkina Faso)](https://github.com/WASHNote/WASHWeb/wiki/First-country-WASH-Web-use-case)
+* [First cross-country use case](https://github.com/WASHNote/WASHWeb/wiki/First-cross-country-WASH-Web-use-case)
 
 ## Plan Documents
 
