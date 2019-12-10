@@ -30,14 +30,10 @@ This use case is designed to be a first level / test case of providing WASH Web 
 3. User may choose to click through to the wikipedia page with more information on that organization (whether the page exists  or not)
 4. User may edit the information in the template. This should then be picked up as an edit that needs to be moderated / reviewed to update wikidata and subsequently the WASH Web.
 
-**Other information:**
-
-Create a completely new country Water and sanitation web page such as:
+## Further explanation
+The idea is probably to create a completely new country Water and sanitation web page such as:
 https://fr.wikipedia.org/wiki/Eau_potable_et_assainissement_au_Burkina_Faso
 
-
-
-## The narrative
 Live examples are:
 https://fr.wikipedia.org/wiki/Eau_potable_et_assainissement_au_Maroc
 Or:
