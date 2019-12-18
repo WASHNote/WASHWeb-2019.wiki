@@ -1,22 +1,24 @@
-This use case is designed to be a first level / test case of providing WASH Web information to Wikipedia users on a geographical basis. First at country level and then later at more local geographical levels.
+Active use of WASH Web data to update pages for Wikipedia users on water and sanitation a geographical basis ("Country X"). This use case is at country level. As this is the first test case, others at local geographical levels are expected if this is successful.
 
-**Title:** Wikipedia reader/editor of a "Water and sanitation in country X" is able to read and edit up to date information about key stakeholders responsible for water and sanitation
+**Title:** Wikipedia reader/editor of a "Water and sanitation in country X" is able to access and edit WASH Web referenced data about key stakeholders responsible for water and sanitation with automation supporting a two way moderation of public WASH data sources.
 
-**Story:** The user visits the page and clicks through to read about the individual entities/stakeholders/groups in country X to find more information.
+**Story:** 
+PART 1: The user visits the page and clicks through to read about the individual entities/stakeholders/groups in country X to find more information. 
+PART 2: Changes to the initial page on "Country X" or in the entity/stakeholder/group webpage will trigger a moderation of public WASH Web data sources.
 
-**Primary actor:** Wikipedia reader/editor interested / from the country X
+**Primary actor:** Wikipedia reader/editor interested / from the country X. The moderator/owner of public WASH data sources.
 
-**Goal in context:** To find information about country WASH stakeholders
+**Goal in context:** To find quality public information about WASH stakeholders in Country X in line with Wikipedia guidelines.
 
-**Scope:** Wikipedia
+**Scope:** Wikipedia, wikidata
 
-**Level:** Not sure what level...
+**Level:** 
 
-**Stakeholders and Interests:** The key stakeholders are the wikipedia reader/editor, the template developer, the WASH Web registry and wikidata community to manage the list of entities
+**Stakeholders and Interests:** The key stakeholders are the wikipedia reader/editor, the template developer, the WASH Web registry or other public WASH data sources and wikidata community to manage the list of entities
 
-**Pre-conditions:** Data on stakeholders (entities) in the WASH Web registry and reflected in the Wikidata; some initial wikipedia content should have been written already or be written in preparation.
+**Pre-conditions:** Data on stakeholders (entities) in the WASH Web registry and reflected in the Wikidata; template on wikipedia pulling information from wikidata; some initial wikipedia content should have been written already or be written in preparation.
 
-**Minimal guarantees:** The web page is visited by readers. 
+**Minimal guarantees:** The web page is visited by readers.
 
 **Success guarantees:** The web page is visited. There are updates by other wikipedia users to the web page. There is a working flow between edits on the page and updated entries in wikidata/WASH Web so that changes to information can be moderated and the database kept up to date.
 
