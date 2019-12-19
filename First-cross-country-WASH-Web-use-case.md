@@ -1,9 +1,9 @@
-This cross-country use case is one where the registry can be used to update several country entries on wikidata at once and auto-generate wikipedia pages and a list of entries page. 
+This cross-country use case is one where the registry can be used to update several country entries on wikidata at once and auto-generate specific parts of wikipedia pages and a list of entries page.
 
 **Title:** Wikipedia reader/editor of a "Water and sanitation in country X" is able to access and edit information about the lead ministry / institution of each country.
 
-**Story:** 
-PART 1: The user visits the page and clicks through to read about the individual entities/stakeholders/groups in country X to find more information. 
+**Story:**
+PART 1: The user visits the page and clicks through to read about the individual entities/stakeholders/groups in country X to find more information.
 PART 2: Changes to the initial page on "Country X" or in the lead institution webpage will trigger a moderation of public WASH Web data sources.
 
 **Primary actor:** Wikipedia reader/editor interested / from the country X. The moderator/owner of secondary public WASH data sources.
@@ -12,7 +12,7 @@ PART 2: Changes to the initial page on "Country X" or in the lead institution we
 
 **Scope:** Wikipedia, wikidata
 
-**Level:** 
+**Level:**
 
 **Stakeholders and Interests:** The key stakeholders are the wikipedia reader/editor, the template developer, the WASH Web registry or other public WASH data sources and wikidata community to manage the list of entities. GLAAS may be interested.
 
@@ -27,19 +27,19 @@ PART 2: Changes to the initial page on "Country X" or in the lead institution we
 **Triggers:** Visiting WASH in country X page
 
 **Basic flow:**
-- Mapping public GLAAS data to wikidata (names of insititutions/ministries responsible for water and sanitation
+- Mapping public GLAAS data to wikidata (names of institutions/ministries responsible for water and sanitation
 - Mapping those entities to wikipedia pages that exist
 - User visits country page
 - Template on country page generates information for the user stored in wikidata with country statistics / data from GLAAS data and or updates by users on wikidata
-- Link generated in template to entity page (even if it does not exist to suggest it be added)
+- Link generated in template to entity page (even if it does not exist, then suggest it to be added)
 
 ## Further explanation
 
-This cross-country use case is one where the registry can be used to update several country entries on wikidata at once and autogenerate wikipedia pages and a list of entries page. 
+This cross-country use case is one where the registry can be used to update several country entries on wikidata at once and auto-generate specific parts of wikipedia pages and a list of entries page.
 
 Alternative: The same information can be data that can be used on individual Water and Sanitation for a country page in the English info boxes with an update to the info box template.
 
-The idea will be to see how we can add information for the Ministry responsible for Water Supply and ensure that we have it linked to the correct existing wiki pages and wiki data entries if they exist. If they do not, we will add the relevant information derived from GLAAS and contained in the WASH Web organization registry. There is GLAAS data for several years so we will also have information to link prior ministries to new ones and be able to show that in a country wiki page.
+The idea will be to see how we can add information for the Ministry responsible for Water Supply and ensure that we have it linked to the correct existing wiki pages and wikidata entries if they exist. If they do not, we will add the relevant information derived from GLAAS and contained in the WASH Web organization registry. There is GLAAS data for several years so we will also have information to link prior ministries to new ones and be able to show that in a country wiki page.
 
 The first page may be a list of water ministries modeled after:
 https://en.wikipedia.org/wiki/List_of_health_departments_and_ministries

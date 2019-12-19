@@ -1,9 +1,9 @@
-Active use of WASH Web data to update pages for Wikipedia users on water and sanitation a geographical basis ("Country X"). This use case is at country level. As this is the first test case, others at local geographical levels are expected if this is successful.
+Active use of WASH Web data to update pages for Wikipedia users on water and sanitation on a geographical basis ("Country X"). This use case is at the country level. As this is the first test case, others at local geographical levels are expected if this is successful.
 
 **Title:** Wikipedia reader/editor of a "Water and sanitation in country X" is able to access and edit WASH Web referenced data about key stakeholders responsible for water and sanitation with automation supporting a two way moderation of public WASH data sources.
 
-**Story:** 
-PART 1: The user visits the page and clicks through to read about the individual entities/stakeholders/groups in country X to find more information. 
+**Story:**
+PART 1: The user visits the page and clicks through to read about the individual entities/stakeholders/groups in country X to find more information.
 PART 2: Changes to the initial page on "Country X" or in the entity/stakeholder/group webpage will trigger a moderation of public WASH Web data sources.
 
 **Primary actor:** Wikipedia reader/editor interested / from the country X. The moderator/owner of public WASH data sources.
@@ -12,7 +12,7 @@ PART 2: Changes to the initial page on "Country X" or in the entity/stakeholder/
 
 **Scope:** Wikipedia, wikidata
 
-**Level:** 
+**Level:**
 
 **Stakeholders and Interests:** The key stakeholders are the wikipedia reader/editor, the template developer, the WASH Web registry or other public WASH data sources and wikidata community to manage the list of entities
 
