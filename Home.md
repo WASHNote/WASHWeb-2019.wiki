@@ -1,5 +1,8 @@
 # Welcome to the WASHWeb Wiki!
 
+**This wiki has moved to: https://git.washnote.org/WASHWeb/WASHWeb-2019/wiki **
+
+
 > Exploration of how to link water, sanitation and hygiene (WASH) data and more.
 
 This is a collaborative space which serves as our *"project memory"*. It is
@@ -9,10 +12,10 @@ requires regular updates to keep fresh and relevant.
 
 ## Organising
 
-* [Issue tracker](https://github.com/nickdickinson/WASHWeb/issues)
-* [Milestones](https://github.com/nickdickinson/WASHWeb/milestones)
-* [Project boards](https://github.com/nickdickinson/WASHWeb/projects)
-* [This Wiki](https://github.com/nickdickinson/WASHWeb/wiki)
+* [Issue tracker](https://git.washnote.org/WASHWeb/WASHWeb-2019/issues)
+* [Milestones](https://git.washnote.org/WASHWeb/WASHWeb-2019/milestones)
+* [Project boards](https://git.washnote.org/WASHWeb/WASHWeb-2019/projects/2)
+* [This Wiki](https://git.washnote.org/WASHWeb/WASHWeb-2019/wiki)
 
 ## Meeting Minutes
 
