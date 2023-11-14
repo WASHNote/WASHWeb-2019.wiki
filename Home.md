@@ -16,27 +16,3 @@ requires regular updates to keep fresh and relevant.
 * [Milestones](https://git.washnote.org/WASHWeb/WASHWeb-2019/milestones)
 * [Project boards](https://git.washnote.org/WASHWeb/WASHWeb-2019/projects/2)
 * [This Wiki](https://git.washnote.org/WASHWeb/WASHWeb-2019/wiki)
-
-## Meeting Minutes
-
-* [[2019-10-15]]
-* [[2019-10-23]]
-
-## Wikidata
-
-* [decentral1se as Decentral1seNL](https://www.wikidata.org/wiki/User:Decentral1seNL)
-* [nickdickinson as Waternote](https://www.wikidata.org/wiki/User:Waternote)
-
-## Use cases (draft)
-
-* [First country use case (Burkina Faso)](https://github.com/WASHNote/WASHWeb/wiki/First-country-WASH-Web-use-case)
-* [First cross-country use case](https://github.com/WASHNote/WASHWeb/wiki/First-cross-country-WASH-Web-use-case)
-
-## Plan Documents
-
-* [[Communication]]
-
-## Miscellaneous
-
-* [[Brainstorming]]
-* [[Relevant IT organisations]]
